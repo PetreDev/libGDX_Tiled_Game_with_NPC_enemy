@@ -1,0 +1,47 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "maps/dungeon_map.tmx",
+    "expandedProjectPaths": [
+        ".",
+        "maps/tilesets",
+        "maps"
+    ],
+    "fileStates": {
+        "maps/dungeon_map.tmx": {
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 481.5,
+                "y": 557.5
+            }
+        },
+        "maps/tilesets/dungeon_tiles.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/Petre/Downloads/0x72_DungeonTilesetII_v1.7/0x72_DungeonTilesetII_v1.7",
+    "map.height": 48,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 64,
+    "openFiles": [
+        "maps/dungeon_map.tmx",
+        "maps/tilesets/dungeon_tiles.tsx"
+    ],
+    "project": "untitled.tiled-project",
+    "property.type": "int",
+    "recentFiles": [
+        "maps/tilesets/dungeon_tiles.tsx",
+        "maps/dungeon_map.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

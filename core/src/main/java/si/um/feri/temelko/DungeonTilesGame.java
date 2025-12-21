@@ -679,7 +679,7 @@ public class DungeonTilesGame extends ApplicationAdapter {
         float targetY = MathUtils.clamp(playerCenterY, minCameraY, maxCameraY);
 
         Vector3 target = new Vector3(targetX, targetY, 0f);
-        camera.position.lerp(target, MathUtils.clamp(5f * delta, 0f, 1f)); // smooth but responsive
+        camera.position.lerp(target, MathUtils.clamp(5f * delta, 0f, 1f));
     }
 
     private int getIntProperty(RectangleMapObject zone, String key) {
